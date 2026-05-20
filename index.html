@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título de la página -->
+    <title>FerrumGonz | Herramientas y Construcción</title>
+
+    <!-- Archivo CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Librería de iconos -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <!-- Logo empresa -->
+        <div class="logo">
+
+            <img src="img/logo.png" alt="Logo FerrumGonz">
+            <h2>FERRUMGONZ</h2>
+
+        </div>
+
+        <!-- Menú navegación -->
+        <nav class="navbar">
+
+            <!-- Scroll hacia secciones -->
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#galeria">Galería</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#desarrolladores">Desarrolladores</a>
+
+        </nav>
+
+        <!-- Botón modo oscuro -->
+        <button id="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </header>
+ 
+    <!-- ================= BANNER PRINCIPAL ================= -->
+
+<section class="banner" id="inicio">
+
+    <!-- Imágenes carrusel -->
+    <div class="slider">
+
+        <img src="img/banner1.png" class="slide active">
+
+        <img src="img/banner2.png" class="slide">
+
+        <img src="img/banner3.png" class="slide">
+
+    </div>
+
+    <div class="banner-content">
+
+        <h1>
+            CONSTRUIMOS <br>
+            <span>TUS SUEÑOS</span>
+        </h1>
+
+        <p>
+            Todo lo que necesitas en herramientas
+            y materiales de construcción.
+        </p>
+
+        <a href="#productos" class="btn">
+            Ver Productos
+        </a>
+
+    </div>
+
+</section>
+    <!-- ================= PRODUCTOS ================= -->
+
+    <section class="productos" id="productos">
+
+        <h2>NUESTROS PRODUCTOS</h2>
+        <!-- Buscador productos -->
+
+        <input
+            type="text"
+            id="buscar"
+            placeholder="Buscar producto..."
+            class="buscador">
+
+        <div class="cards-container">
+
+            <!-- Producto 1 -->
+            <div class="card producto">
+
+                <img src="img/taladro.png" alt="Taladro">
+
+                <h3>Taladro Industrial</h3>
+
+                <p>
+                    Potente taladro profesional
+                    para trabajos de construcción.
+                </p>
+
+                <span>450.000 Gs</span>
+
+                <button class="comprar"
+                    data-producto="Taladro Industrial">
+                    Comprar
+                </button>
+
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="card producto">
+
+                <img src="img/casco.png" alt="Casco">
+
+                <h3>Casco de Seguridad</h3>
+
+                <p>
+                    Protección certificada para obras
+                    y construcciones.
+                </p>
+
+                <span>85.000 Gs</span>
+
+                <button class="comprar"
+                    data-producto="Casco de Seguridad">
+                    Comprar
+                </button>
+
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="card producto">
+
+                <img src="img/cemento.png" alt="Cemento">
+
+                <h3>Cemento Premium</h3>
+
+                <p>
+                    Material resistente y duradero
+                    para cualquier tipo de obra.
+                </p>
+
+                <span>55.000 Gs</span>
+
+                <button class="comprar"
+                    data-producto="Cemento Premium">
+                    Comprar
+                </button>
+
+            </div>
+
+             <!-- Producto 4 -->
+            <div class="card producto">
+
+                <img src="img/martillo.png" alt="Martillo">
+
+                <h3>Martillo</h3>
+
+                <p>
+                    Resistente y duradero, con cabeza de acero y 
+                    mango ergonómico antideslizante.
+                </p>
+
+                <span>50.000 Gs</span>
+
+                <button class="comprar"
+                    data-producto="Martillo">
+                    Comprar
+                </button>
+
+            </div>
+             <!-- Producto 5 -->
+            <div class="card producto">
+
+                <img src="img/guantes.png" alt="Guantes">
+
+                <h3>Guantes</h3>
+
+                <p>
+                    Brinda protección, buen agarre y comodidad.
+                </p>
+
+                <span>45.000 Gs</span>
+
+                <button class="comprar"
+                    data-producto="Guantes">
+                    Comprar
+                </button>
+
+            </div>
+            <!-- Producto 6 -->
+            <div class="card producto">
+
+                <img src="img/metro.png" alt="Metro">
+
+                <h3>Cinta Métrica</h3>
+
+                <p>
+                    Brinda resistencia, con carcasa durable. Ideal para
+                    mediciones rápidas y exactas.
+                </p>
+
+                <span>35.000 Gs</span>
+
+                <button class="comprar"
+                    data-producto="Metro">
+                    Comprar
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= GALERÍA ================= -->
+
+    <section class="galeria" id="galeria">
+
+        <h2>GALERÍA</h2>
+
+        <div class="galeria-container">
+
+            <!-- Imágenes galería -->
+            <img src="img/galeria1.png" alt="">
+            <img src="img/galeria2.png" alt="">
+            <img src="img/galeria3.png" alt="">
+            <img src="img/galeria4.png" alt="">
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+
+    <section class="contacto" id="contacto">
+
+        <h2>CONTÁCTANOS</h2>
+
+        <!-- Formulario -->
+        <form id="formulario">
+
+            <!-- Campo nombre -->
+            <input
+                id="nombre"
+                type="text"
+                placeholder="Nombre completo"
+                required>
+
+            <!-- Campo correo -->
+            <input
+                id="correo"
+                type="email"
+                placeholder="Correo electrónico"
+                required>
+
+            <!-- Combobox -->
+            <select id="tipo" required>
+
+                <option value="">
+                    Seleccione una opción
+                </option>
+
+                <option>Consulta</option>
+                <option>Queja</option>
+                <option>Sugerencia</option>
+
+            </select>
+
+            <!-- Radio buttons -->
+
+            <!--Título-->
+            <label class="radio-title">
+                Seleccione prioridad:
+            </label>
+
+            <div class="radio-group">
+
+               <label>
+                    <input
+                        type="radio"
+                        name="prioridad"
+                        value="Baja"
+                        required>
+                        Baja
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="prioridad"
+                        value="Media">
+                        Media
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="prioridad"
+                        value="Alta">
+                        Alta
+                </label>
+
+            </div>
+
+            <!-- Área de mensaje -->
+            <textarea
+                id="mensaje"
+                placeholder="Escribe tu mensaje..."
+                required></textarea>
+
+            <!-- Checkbox -->
+            <label class="checkbox">
+
+                <input type="checkbox" required>
+
+                Acepto los términos y condiciones
+
+            </label>
+
+            <!-- Botón enviar -->
+            <button type="submit" class="btn">
+                Enviar Mensaje
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ================= DESARROLLADORES ================= -->
+
+    <section class="desarrolladores" id="desarrolladores">
+
+        <h2>DESARROLLADORES</h2>
+
+        <div class="dev-container">
+
+            <!-- Desarrollador 1 -->
+            <div class="dev-card">
+
+                <img src="img/dev.PNG" alt="">
+
+                <h3>Carlos González</h3>
+
+                <p>
+                    Técnico en Informática. <br>
+                    Estudiante de Ing. Informática.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MODAL ================= -->
+
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <!-- Botón cerrar -->
+            <span id="cerrar-modal">&times;</span>
+
+            <h2>
+                ✅ Mensaje enviado
+            </h2>
+
+            <p>
+                Gracias por contactar con FerrumGonz.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h3>FerrumGonz</h3>
+
+        <p>
+            Herramientas y Construcción
+        </p>
+
+        <!-- Redes sociales -->
+        <div class="redes">
+
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-whatsapp"></i>
+
+        </div>
+
+        <p>📍 Carapeguá, Paraguay</p>
+        <p>📞 +595 981 000000</p>
+        <p>📧 contacto@ferrumgonz.com</p>
+
+        <p class="copy">
+            © 2026 Todos los derechos reservados
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- Archivo JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
